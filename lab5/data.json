@@ -1,0 +1,19 @@
+{
+  "/games": {
+    "get": {
+      "data": [
+        { "id": 1, "name": "Counter-Strike 2", "genre": "Шутер", "online": "~1.5" },
+        { "id": 2, "name": "Dota 2", "genre": "MOBA", "online": "~0.7" },
+        { "id": 3, "name": "League of Legends", "genre": "MOBA", "online": "~118.0" }
+      ]
+    }
+  },
+  "/register": {
+    "post": {
+      "data": {
+        "status": "success",
+        "message": "Пользователь зарегистрирован"
+      }
+    }
+  }
+}
